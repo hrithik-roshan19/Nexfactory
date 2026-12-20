@@ -17,7 +17,8 @@
     "test:maintenance": "node --test server/services/maintenanceService.test.js",
     "test:workflow-api": "node --test server/routes/imsWorkflowRoutes.test.js",
     "test:backend": "node --test server/services/rulEngine.test.js server/services/maintenanceService.test.js server/routes/imsWorkflowRoutes.test.js server/services/multiSensorRiskService.test.js server/services/imsSimulator.test.js server/routes/telemetryRoutes.test.js server/routes/simulatorRoutes.test.js",
-    "start": "concurrently \"npm run server\" \"npm run dev\""
+    "dev:all": "node --env-file=.env server/devAll.js",
+    "start": "npm run dev:all"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.2",

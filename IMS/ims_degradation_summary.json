@@ -1,0 +1,62 @@
+{
+    "project": "NexFactory",
+    "dataset": "IMS Bearing Dataset",
+    "analysis": "Temporal vibration degradation",
+    "total_observations": 9464,
+    "datasets": {
+        "1st_test": {
+            "observations": 2156,
+            "start_time": "2003-10-22 12:06:24",
+            "end_time": "2003-11-25 23:39:56",
+            "initial_health": 61.62,
+            "final_health": 31.33,
+            "mean_health": 45.692,
+            "minimum_health": 0.27,
+            "health_change": -30.29,
+            "health_trend_slope": -0.014728,
+            "anomalies": 632,
+            "anomaly_rate": 0.293135
+        },
+        "2nd_test": {
+            "observations": 984,
+            "start_time": "2004-02-12 10:32:39",
+            "end_time": "2004-02-19 06:22:39",
+            "initial_health": 75.553,
+            "final_health": 100.0,
+            "mean_health": 71.47,
+            "minimum_health": 0.0,
+            "health_change": 24.447,
+            "health_trend_slope": -0.069777,
+            "anomalies": 984,
+            "anomaly_rate": 1.0
+        },
+        "3rd_test": {
+            "observations": 6324,
+            "start_time": "2004-03-04 09:27:46",
+            "end_time": "2004-04-18 02:42:55",
+            "initial_health": 0.0,
+            "final_health": 83.333,
+            "mean_health": 60.012,
+            "minimum_health": 0.0,
+            "health_change": 83.333,
+            "health_trend_slope": -0.003614,
+            "anomalies": 6324,
+            "anomaly_rate": 1.0
+        }
+    },
+    "health_index": {
+        "range": "0-100",
+        "healthy": "80-100",
+        "warning": "60-79.99",
+        "degraded": "40-59.99",
+        "critical": "0-39.99"
+    },
+    "features_used": [
+        "ch1_rms",
+        "ch1_std",
+        "ch1_peak",
+        "ch1_peak_to_peak",
+        "ch1_kurtosis",
+        "ch1_crest_factor"
+    ]
+}
