@@ -1,0 +1,51 @@
+services:
+  - type: web
+    name: nexfactory-ml
+    runtime: python
+    plan: free
+    autoDeployTrigger: "off"
+    buildCommand: >-
+      python -m pip install --only-binary=:all: --upgrade pip==26.3.1 setuptools==84.1.0 && python -m pip install --only-binary=:all: -r ml-service/requirements.txt
+      && python -m pip check && python ml-service/cloud_demo.py
+    startCommand: python -m uvicorn app:app --app-dir ml-service --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /live
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.11"
+      - key: NODE_ENV
+        value: production
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"
+      - key: ML_API_TOKEN
+        sync: false
+      - key: ARTIFACT_MODE
+        value: cloud_demo
+  - type: web
+    name: nexfactory-api
+    runtime: node
+    plan: free
+    autoDeployTrigger: "off"
+    buildCommand: npm ci --omit=dev
+    startCommand: node server/db/init.js && node server/index.js
+    healthCheckPath: /live
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: ML_SERVICE_URL
+        sync: false
+      - key: ML_API_TOKEN
+        sync: false
+      - key: OPERATOR_TOKEN
+        sync: false
+      - key: ARTIFACT_MODE
+        value: cloud_demo

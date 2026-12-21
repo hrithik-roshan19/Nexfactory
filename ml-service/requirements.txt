@@ -1,0 +1,28 @@
+# CPython 3.11.11 on Render Linux x86_64. Keep the saved estimator ABI stable.
+fastapi==0.168.3
+annotated-doc==0.0.7
+opentelemetry-api==1.45.2
+pydantic==2.13.5
+scipy==1.17.1
+uvicorn==0.34.0
+scikit-learn==1.7.2
+numpy==2.2.6
+pandas==2.2.3
+joblib==1.4.2
+psycopg2-binary==2.9.10
+
+# Runtime dependencies pinned to the model verification environment.
+annotated-types==0.8.0
+anyio==4.15.1
+click==8.5.0
+h11==0.16.0
+idna==3.20
+pydantic-core==2.46.5
+python-dateutil==2.9.0.post0
+pytz==2026.4
+six==1.17.0
+starlette==1.11.2
+threadpoolctl==3.7.0
+typing-inspection==0.4.4
+typing-extensions==4.16.0
+tzdata==2026.4
