@@ -806,17 +806,6 @@ Ignored datasets and artifacts must be restored or regenerated locally. Adding a
 
 The prototype does not presently have device authentication. Do not expose unauthenticated ingestion to the public internet. Model outputs cannot substitute for qualified maintenance judgment or machinery safety systems.
 
-## Credits and acknowledgements
-
-- Original project: [Priyanshi0907/NexFactory](https://github.com/Priyanshi0907/NexFactory), developed by Team Gamma for Build With Bharat.
-- Upstream contributors: Priyanshi Choudhary, Raina Goel, Kunal Chauhan and Kartik Tyagi.
-- Upgraded implementation documented here: PostgreSQL, Python ML service, IMS research-data analytics, simulation, multi-sensor risk and maintenance workflows.
-- Dataset acknowledgement: IMS bearing research data distributed through the NASA prognostics data repository.
-
-Preserve upstream copyright and license notices when redistributing source. Refer to the repository's LICENSE file, where present, and applicable dataset terms.
-
----
-
 <div align="center">
 
 **NexFactory AI — Turning machine observations into maintenance decisions.**
